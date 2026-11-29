@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-29 03:46 UTC",
+  "scraped_at": "2026-11-29 13:43 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Moderna",
@@ -22,24 +22,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Moderna",
-      "title": "Supervisor, Stability Quality Control",
-      "location": "Madrid, MD, Spain",
-      "url": "https://es.indeed.com/viewjob?jk=d2836346cb9ea57c",
-      "direct_url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Madrid---Spain/Supervisor--Stability-Quality-Control_R20277",
-      "company_url": "https://es.indeed.com/cmp/Moderna",
-      "date_posted": "2026-11-29",
-      "description": "If you’re interested in this role, please apply in English and include an English version of your Resume/CV.  \n\n**The Role:**\n\nJoining Moderna means advancing mRNA science to transform medicine. Work with exceptional global teams on a broad pipeline and build a career that makes a real difference for patients.\n\nModerna is strengthening its international centre for analytical excellence in Madrid, the largest of its kind outside the United States. The site supports our global manufacturing network and advancing mRNA portfolio. We welcome talent ready to drive innovative research and development.\n\nAs an individual contributor at Moderna’s Madrid site, you will oversee the day-to-day execution and coordination of stability activities, ensuring compliance with current Good Manufacturing Practices (cGMP), regulatory requirements, internal procedures, and established quality standards.\n\nYou will provide technical guidance and operational oversight to the Quality Control (QC) team, ensuring effective resource allocation, accurate stability data management, and timely, compliant execution of stability programs.\n\nWorking closely with cross-functional partners and internal and external sites, you will connect stability operations with product lifecycle management, regulatory commitments, project delivery, and continuous improvement.\n\n**Here’s What You’ll Do:**\n\n* Serve as the QC lead and main point of contact for the Madrid QC laboratory’s Stability Program, supervising and coordinating the execution of stability studies in accordance with approved protocols, applicable regulatory guidelines, and internal procedures.\n* Oversee the planning, scheduling, and execution of stability activities, coordinating resources and tracking progress to ensure every required stability time point is pulled, tested, and reviewed within established timelines and in accordance with procedures.\n* Ensure appropriate management of stability samples throughout their lifecycle, including receipt, storage, inventory control, sample pulls, distribution, and reconciliation, maintaining accurate documentation at each stage.\n* Monitor stability study progress, identify potential delays and operational risks, and implement appropriate mitigation actions. Communicate stability program status, operational risks, and relevant quality issues to management and key stakeholders.\n* Ensure appropriate monitoring and control of stability storage conditions, including the management and escalation of temperature excursions.\n* Support and coordinate the preparation, review, and maintenance of stability protocols in both Veeva and the Laboratory Information Management System (LIMS), together with stability reports, stability data tables, and associated documentation.\n* Maintain oversight of stability data trending and ensure accurate management of stability data. Contribute to the investigation and assessment of out-of-specification (OOS), out-of-trend (OOT), and atypical stability results, ensuring timely escalation and appropriate follow-up.\n* Write, revise, and approve standard operating procedures (SOPs), technical protocols, and reports, supporting consistent execution and clear, compliant documentation across stability operations.\n* Collaborate closely with QC managers and supervisors, Quality Assurance, external QC partners, internal and external manufacturing sites, Regulatory, and other cross-functional teams to support product lifecycle management, regulatory commitments, projects, and continuous improvement initiatives.\n* Support internal and external audits and regulatory inspections, providing the documentation and evidence required to demonstrate compliant execution and oversight of stability activities.\n* Follow Good Documentation Practices and Data Integrity requirements, ensuring that data, documentation, and records are completed and maintained for business use and remain available to support audits and inspections.\n* Identify and implement opportunities to improve stability workflows, sample management, documentation practices, and operational efficiency. Streamline review workflows, automate processes, and improve turnaround times while maintaining compliance.\n* Collaborate with digital and systems teams to optimize LIMS functionality for review and stability operations. Explore opportunities to work with Generative AI tools to support documentation and workflow improvement where approved and appropriate, within applicable quality, data-integrity, and information-security requirements.\n* Support the development and monitoring of key performance indicators (KPIs) for stability activities, including on-time execution, compliance, and quality performance, helping the team identify priorities for operational improvement.\nTrain other team members and provide technical guidance, strengthening consistent, compliant execution of stability activities through hands-on expertise and knowledge sharing.  \n\n**The key Moderna Mindsets you’ll need to succeed in the role:**\n\n* **“We behave like owners. The solutions we’re building go beyond any job description.”**  \n  Take ownership of day-to-day stability coordination, anticipate operational risks, and bring the right partners together to keep studies on schedule, data accurate, and commitments fulfilled.\n* **“We digitize everywhere possible using the power of code to maximize our impact on patients.”**  \n  Look for opportunities to strengthen LIMS-enabled operations, streamline review workflows, and explore appropriate automation and Generative AI applications while maintaining compliance and data integrity.\n\n  \n\n**Here’s What You’ll Need (Basic Qualifications)**\n\n* BA/BS in a relevant scientific discipline.\n* Working experience: +5 years´relevant professional experience in Quality Control, Stability, or related functions within the pharmaceutical or biotechnology industry.\n* Experience with analytical chemistry review including chromatographic techniques and/or bioassay review.\n* Str",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "leavesandaccommodations@modernatx.com",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
