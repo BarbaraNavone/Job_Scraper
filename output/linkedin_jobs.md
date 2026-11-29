@@ -1,5 +1,5 @@
 # 🔥 LinkedIn — Biotechnology & Bioinformatics x Barbara Roles
-*Last updated: 2026-11-28 22:56 UTC*
+*Last updated: 2026-11-29 03:44 UTC*
 
 **0 new role(s)** since last run · 0 total in last 1h
 
