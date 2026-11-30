@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Biotechnology & Bioinformatics x Barbara Roles
-*Last updated: 2026-11-29 23:17 UTC*
+*Last updated: 2026-11-30 04:51 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Research assistant (praedoc) (f/m/d) (DM-PHY-995)](https://www.linkedin.com/jobs/view/4494502443/) — Freie Universität Berlin
+- 📍 **Location:** Berlin, Berlin, Germany
+- 🕒 **Posted:** 2026-11-30

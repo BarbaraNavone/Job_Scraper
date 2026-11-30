@@ -1,7 +1,31 @@
 {
-  "scraped_at": "2026-11-29 23:17 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-11-30 04:51 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Freie Universität Berlin",
+      "title": "Research assistant (praedoc) (f/m/d) (DM-PHY-995)",
+      "location": "Berlin, Berlin, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4494502443/",
+      "date_posted": "2026-11-30",
+      "salary": "",
+      "ats": "LinkedIn",
+      "remote_query": false,
+      "description": "Who We Are\n\nThe Clementi's group in the Physics Department at Freie Universität Berlin works on the definition and implementation of strategies to study complex biophysical processes on long timescales. We use data-driven methods for systematic coarse-graining of macromolecular systems, to bridge molecular and cellular scales. We work on a theoretical formulation to exploit the complementary information that can be obtained in simulation and experiment, to combine the approximate but high-resolution structural and dynamical information from computational models with the \"exact\" but lower resolution information available from experiments.\n\nWhat You Can Expect In Your New Role\n\nWe seek a doctoral researcher (75%) to work on the development and application of coarse-graining methodologies to study macromolecular dynamics with machine learning and experimental data.\n\nThe position will be part of the project ProDyGe (Protein Dynamics with Generalized machine-learned potentials), funded by the European Research Council (ERC-AdG). The candidate will use machine learning approaches (deep neural networks) to design representations and transferable energy models for proteins. Different resolutions will be explored. The models will then be used to study specific protein systems in collaboration with experimental groups.\n\nKey Requirements\n\nCandidates must have a Master’s degree in Physics, Applied Physics, or related fields\n\nDesirable\n\nEnglish language fluent, spoken and written.\n\nStrong background in computational physics. Previous experience in machine learning, especially deep neural networks.\n\nBenefits And Other Advantages\n\nSalary in line with the collective agreement for the civil service at the state level (TV-L FU), plus additional one-off annual payment\nFlexible working hours and mobile working by arrangement, where possible\nThirty days of vacation (based on a five-day working week)\nOffice closed on December 24 and December 31\nNumerous training and continuing education options for professional and personal development\nOpportunity to participate in University Sports Center courses and the health promotion program\n\nIf you are interested in what we have to offer,\n\nthen you can send your application materials to us directly. Simply submit your application exclusively via our career portal by clicking the “Apply now” button. Unfortunately, we cannot consider applications by post or by e-mail.\n\nYou can also get in touch with Mr./Ms. Hartmann-Rolke (s.hartmann-rolke@fu-berlin.de).\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nPart-time\n\nIndustries\n\nResearch Services"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Freie Universität Berlin",
+      "title": "Research assistant (praedoc) (f/m/d) (DM-PHY-995)",
+      "location": "Berlin, Berlin, Germany",
+      "url": "https://www.linkedin.com/jobs/view/4494502443/",
+      "date_posted": "2026-11-30",
+      "salary": "",
+      "ats": "LinkedIn",
+      "remote_query": false,
+      "description": "Who We Are\n\nThe Clementi's group in the Physics Department at Freie Universität Berlin works on the definition and implementation of strategies to study complex biophysical processes on long timescales. We use data-driven methods for systematic coarse-graining of macromolecular systems, to bridge molecular and cellular scales. We work on a theoretical formulation to exploit the complementary information that can be obtained in simulation and experiment, to combine the approximate but high-resolution structural and dynamical information from computational models with the \"exact\" but lower resolution information available from experiments.\n\nWhat You Can Expect In Your New Role\n\nWe seek a doctoral researcher (75%) to work on the development and application of coarse-graining methodologies to study macromolecular dynamics with machine learning and experimental data.\n\nThe position will be part of the project ProDyGe (Protein Dynamics with Generalized machine-learned potentials), funded by the European Research Council (ERC-AdG). The candidate will use machine learning approaches (deep neural networks) to design representations and transferable energy models for proteins. Different resolutions will be explored. The models will then be used to study specific protein systems in collaboration with experimental groups.\n\nKey Requirements\n\nCandidates must have a Master’s degree in Physics, Applied Physics, or related fields\n\nDesirable\n\nEnglish language fluent, spoken and written.\n\nStrong background in computational physics. Previous experience in machine learning, especially deep neural networks.\n\nBenefits And Other Advantages\n\nSalary in line with the collective agreement for the civil service at the state level (TV-L FU), plus additional one-off annual payment\nFlexible working hours and mobile working by arrangement, where possible\nThirty days of vacation (based on a five-day working week)\nOffice closed on December 24 and December 31\nNumerous training and continuing education options for professional and personal development\nOpportunity to participate in University Sports Center courses and the health promotion program\n\nIf you are interested in what we have to offer,\n\nthen you can send your application materials to us directly. Simply submit your application exclusively via our career portal by clicking the “Apply now” button. Unfortunately, we cannot consider applications by post or by e-mail.\n\nYou can also get in touch with Mr./Ms. Hartmann-Rolke (s.hartmann-rolke@fu-berlin.de).\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nPart-time\n\nIndustries\n\nResearch Services"
+    }
+  ]
 }
