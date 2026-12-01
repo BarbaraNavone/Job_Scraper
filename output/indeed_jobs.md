@@ -1,62 +1,108 @@
 # 🟦 Indeed — Biotechnology & Bioinformatics x Barbara Roles
-*Last updated: 2026-11-30 14:39 UTC*
+*Last updated: 2026-12-01 06:38 UTC*
 
-**10 new role(s)** since last run · 10 total in last 24h
+**18 new role(s)** since last run · 26 total in last 24h
 
-### [ADDETTO CONTROLLO QUALITÀ](https://it.indeed.com/viewjob?jk=c4d709343472b8e3) — Gruppo Veronesi
-- 📍 **Location:** LOM, Italy
+### [mRNA QC Analyst](https://it.indeed.com/viewjob?jk=ad2d4a62a259dfb9) — Thermo Fisher Scientific
+- 📍 **Location:** Monza, LOM, Italy
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-01
+
+### [Ricercatore Junior - Progetto di ricerca](https://it.indeed.com/viewjob?jk=9a40067f9e09c41f) — Istituti Clinici Scientifici Maugeri
+- 📍 **Location:** Pavia, LOM, Italy
+- 💰 **Salary:** $24k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-11-30
+
+### [DIETISTA / BIOLOGO/A NUTRIZIONISTA](https://it.indeed.com/viewjob?jk=350582e4685296dc) — Gruppo Serenissima
+- 📍 **Location:** Treviso, VEN, Italy
+- 💰 **Salary:** $24k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-11-30
+
+### [Data Analyst, P2](https://it.indeed.com/viewjob?jk=450823affffc9b09) — World Food Programme
+- 📍 **Location:** Roma, LAZ, Italy
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-11-30
+
+### [ADDETTO CONTROLLO QUALITÀ](https://it.indeed.com/viewjob?jk=39120982fe985738) — Gruppo Veronesi
+- 📍 **Location:** Cremona, LOM, Italy
 - 💰 **Salary:** $28k–$35k/yr
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-11-30
 
-### [Associate Scientist – Product Application R&D](https://ch.indeed.com/viewjob?jk=e358164b4e8fe791) — Axepta
-- 📍 **Location:** Basel, BS, Switzerland
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-11-30
-
-### [Research Assistant (80-100%)](https://ch.indeed.com/viewjob?jk=686df8de6cc43d33) — Climeworks
-- 📍 **Location:** Zürich, ZH, Switzerland
-- **Work mode:** On-site
-- **Job type:** parttime
-- 🕒 **Posted:** 2026-11-30
-
-### [Research Associate -FwN- (m/f/d)](https://de.indeed.com/viewjob?jk=f39a267eecea1500) — Universität Hildesheim
-- 📍 **Location:** Hildesheim, NI, Germany
-- **Work mode:** On-site
-- **Job type:** parttime, fulltime
-- 🕒 **Posted:** 2026-11-30
-
-### [Research Assistant/Associate (f/m/d) Research Assistant/Associate - Doctoral Student (f/m/d): Morphology control in printed networks of 2D nanosheets](https://de.indeed.com/viewjob?jk=e73fe0d4e2f505c9) — RWTH Aachen University
-- 📍 **Location:** Aachen, NW, Germany
+### [Manufacturing Laboratory Technician Final Test (m/f/d)](https://ch.indeed.com/viewjob?jk=0366e97369fc6343) — BRUKER
+- 📍 **Location:** Fällanden, ZH, Switzerland
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-11-30
+- 🕒 **Posted:** 2026-12-01
 
-### [Research Assistant (f/m/d) - PhD Position in Secure Cloud Systems Scalable and confidential unikernels](https://de.indeed.com/viewjob?jk=5b0fa1d6793f6777) — RWTH Aachen University
-- 📍 **Location:** Aachen, NW, Germany
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-11-30
-
-### [Research assistant (praedoc) (f/m/d)](https://de.indeed.com/viewjob?jk=d2ec88876d0d1a8f) — Freie Universität Berlin
+### [Research assistant (praedoc) (f/m/d)](https://de.indeed.com/viewjob?jk=234ba3d78ef00b77) — Freie Universität Berlin
 - 📍 **Location:** Germany
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-11-30
 
-### [Project assistant with focus on tissue, cell and molecular biology](https://se.indeed.com/viewjob?jk=5eb75decfae6560b) — Lunds Universitet
-- 📍 **Location:** Lund, M, Sweden
+### [Research Scientist – Large Language Models & Reasoning (f/m/d)](https://de.indeed.com/viewjob?jk=6475db753c155b6d) — Siemens
+- 📍 **Location:** Berlin, BE, Germany
+- **Work mode:** On-site
+- **Job type:** parttime, fulltime
+- 🕒 **Posted:** 2026-11-30
+
+### [Laboratory Technician](https://fr.indeed.com/viewjob?jk=3c28b6b62d5bf7e8) — EXCELYA
+- 📍 **Location:** Saclay, A8, France
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-11-30
+
+### [Research Associate Biochemistry](https://nl.indeed.com/viewjob?jk=696d3064e65d1d04) — Lonza
+- 📍 **Location:** Oss, NB, Netherlands
+- 💰 **Salary:** $41k–$58k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-11-30
+
+### [Fabrication Operations Research technician](https://be.indeed.com/viewjob?jk=f83e24321bb844da) — ExxonMobil
+- 📍 **Location:** Machelen, VLG, Belgium
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-11-30
+
+### [Laboratory Scientist to Immuneed](https://se.indeed.com/viewjob?jk=861f939f26247a3a) — People Value
+- 📍 **Location:** Uppsala, C, Sweden
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-11-30
+
+### [Research assistant](https://se.indeed.com/viewjob?jk=76ec0779e84bcfeb) — Uppsala Universitet
+- 📍 **Location:** Uppsala, C, Sweden
 - **Work mode:** On-site
 - **Job type:** contract
 - 🕒 **Posted:** 2026-11-30
 
-### [Research Assistant EYE Q (Specified Purpose up to 24/01/2028)](https://ie.indeed.com/viewjob?jk=713276c029ead0cf) — South East Technological University
-- 📍 **Location:** Waterford, WD, Ireland
-- 💰 **Salary:** $34k/yr
+### [Trainee Laboratory Technician](https://dk.indeed.com/viewjob?jk=c7e6326685713a32) — AGC Biologics
+- 📍 **Location:** København, D84, Denmark
 - **Work mode:** On-site
-- **Job type:** contract
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-01
+
+### [Clinical Research Associate II](https://es.indeed.com/viewjob?jk=ed8ed70d3942f977) — Precision for Medicine
+- 📍 **Location:** Madrid, MD, Spain
+- **Work mode:** Remote in-state eligible
 - 🕒 **Posted:** 2026-11-30
 
-### [Tutkimusapulainen (Ligniinin vaikutus kumin vulkanoitumiseen)/ Research Assistant (Effect of lignin on rubber vulcanization)](https://fi.indeed.com/viewjob?jk=3e1a30092730e997) — Tampereen yliopisto
-- 📍 **Location:** Tampere, F13, Finland
+### [Clinical Research Associate II](https://es.indeed.com/viewjob?jk=839d4dc3139edf6c) — Precision Medicine Group
+- 📍 **Location:** Barcelona, CT, Spain
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-11-30
+
+### [ECLM Data & Legal Analytics - Data Analyst](https://es.indeed.com/viewjob?jk=1cee888a4108ee4e) — Agilent Technologies Spain S.L.
+- 📍 **Location:** Barcelona, CT, Spain
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-11-30
+
+### [Research Scientist](https://no.indeed.com/viewjob?jk=1d1bcadac091a129) — DeepOcean
+- 📍 **Location:** Kristiansand S, Norway
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-11-30
