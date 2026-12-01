@@ -1,8 +1,16 @@
 # 🔥 LinkedIn — Biotechnology & Bioinformatics x Barbara Roles
-*Last updated: 2026-11-30 04:51 UTC*
+*Last updated: 2026-12-01 06:37 UTC*
 
-**1 new role(s)** since last run · 1 total in last 1h
+**3 new role(s)** since last run · 3 total in last 1h
 
-### [Research assistant (praedoc) (f/m/d) (DM-PHY-995)](https://www.linkedin.com/jobs/view/4494502443/) — Freie Universität Berlin
-- 📍 **Location:** Berlin, Berlin, Germany
-- 🕒 **Posted:** 2026-11-30
+### [Software Developer (Python/Django) - Genomic Laboratory Information Management System (LIMS)](https://www.linkedin.com/jobs/view/4496580618/) — EMBL
+- 📍 **Location:** Heidelberg, Baden-Württemberg, Germany
+- 🕒 **Posted:** 2026-12-01
+
+### [Laboratory Technician Potency Assay (w/m/d)](https://www.linkedin.com/jobs/view/4494822192/) — Takeda
+- 📍 **Location:** Singen, Baden-Württemberg, Germany
+- 🕒 **Posted:** 2026-12-01
+
+### [Data Analyst Intern](https://www.linkedin.com/jobs/view/4496262651/) — Ededge Groups
+- 📍 **Location:** United Kingdom
+- 🕒 **Posted:** 2026-12-01
