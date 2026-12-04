@@ -1,140 +1,136 @@
 # 🔥 LinkedIn — Biotechnology & Bioinformatics x Barbara Roles
-*Last updated: 2026-12-03 20:07 UTC*
+*Last updated: 2026-12-04 12:42 UTC*
 
-**34 new role(s)** since last run · 34 total in last 1h
+**33 new role(s)** since last run · 33 total in last 1h
 
-### [#Lavora con Unipd Tecnico di laboratorio per le preparazioni paleontologiche.](https://www.linkedin.com/jobs/view/4492639067/) — Dipartimento della Funzione Pubblica
-- 📍 **Location:** Maserà di Padova, Veneto, Italy
-- 🕒 **Posted:** 2026-12-03
+### [Infermiere/Biologo prelevatore](https://www.linkedin.com/jobs/view/4495792462/) — Diagnostica Biomedica Group Caldarelli
+- 📍 **Location:** Portici, Campania, Italy
+- 🕒 **Posted:** 2026-12-04
 
-### [Università di Padova - Avviso di procedura di mobilità - Tecnico di laboratorio per preparazioni paleontologiche](https://www.linkedin.com/jobs/view/4492629520/) — Dipartimento della Funzione Pubblica
-- 📍 **Location:** Veneto, Italy
-- 🕒 **Posted:** 2026-12-03
+### [Junior SEO & Data Analyst - Internship](https://www.linkedin.com/jobs/view/4498506371/) — H1
+- 📍 **Location:** Milan, Lombardy, Italy
+- 🕒 **Posted:** 2026-12-04
 
-### [SELEZIONE PUBBLICA, PER ESAME-COLLOQUIO E TITOLI, FINALIZZATA ALL’ASSUNZIONE DI N. 01 RICERCATORE III LIV., A TEMPO DETERMINATO TEMPO PIENO, PRESSO IL CREA-CI FOGGIA - PROGETTI WATERMELLON E MITIGA](https://www.linkedin.com/jobs/view/4493060124/) — Dipartimento della Funzione Pubblica
-- 📍 **Location:** Foggia, Apulia, Italy
-- 🕒 **Posted:** 2026-12-03
+### [Data Analyst / ETL Developer](https://www.linkedin.com/jobs/view/4463004977/) — Energee3
+- 📍 **Location:** Reggio Emilia, Emilia-Romagna, Italy
+- 🕒 **Posted:** 2026-12-04
 
-### [SELEZIONE PUBBLICA, PER ESAME-COLLOQUIO E TITOLI, FINALIZZATA ALL’ASSUNZIONE DI N. 01 RICERCATORE III LIV., A TEMPO DETERMINATO TEMPO PIENO, PRESSO IL CREA-CI FOGGIA - PROGETTI WATERMELLON E MITIGA](https://www.linkedin.com/jobs/view/4493057263/) — Dipartimento della Funzione Pubblica
-- 📍 **Location:** Apulia, Italy
-- 🕒 **Posted:** 2026-12-03
+### [Scientist Lab Technician – PCR Assay Development](https://www.linkedin.com/jobs/view/4495779939/) — ELAN Personal AG
+- 📍 **Location:** Risch, Zug, Switzerland
+- 🕒 **Posted:** 2026-12-04
 
-### [Addetto/a Controllo Qualità - Rif. 101037](https://www.linkedin.com/jobs/view/4497317093/) — WeHunt
-- 📍 **Location:** Palermo, Sicily, Italy
-- 🕒 **Posted:** 2026-12-03
+### [BTA / Laborant (m/w/d) Pharmazeutische Mikrobiologie](https://www.linkedin.com/jobs/view/4488540478/) — ALS
+- 📍 **Location:** Münster, North Rhine-Westphalia, Germany
+- 🕒 **Posted:** 2026-12-04
 
-### [Perito junior - controllo Qualità](https://www.linkedin.com/jobs/view/4497310516/) — Adecco
-- 📍 **Location:** Vimercate, Lombardy, Italy
-- 🕒 **Posted:** 2026-12-03
+### [Data Analyst / Scientist - Daten Management (all gender)](https://www.linkedin.com/jobs/view/4491918946/) — ALTEN
+- 📍 **Location:** Forchheim, Bavaria, Germany
+- 🕒 **Posted:** 2026-12-04
 
-### [Junior Logistics Specialist/Procurement & Cost Control Specialist/Quality Control Specialist – Gruppo Corex S.p.A.](https://www.linkedin.com/jobs/view/4497685515/) — Corex Italy
-- 📍 **Location:** Battipaglia, Campania, Italy
-- 🕒 **Posted:** 2026-12-03
+### [Data Analyst](https://www.linkedin.com/jobs/view/4498508558/) — TaskVerse
+- 📍 **Location:** Germany
+- 🕒 **Posted:** 2026-12-04
 
-### [Research Scientist II – Mammalian Cell Engineering](https://www.linkedin.com/jobs/view/4495710353/) — Novartis
-- 📍 **Location:** Basel, Switzerland
-- 🕒 **Posted:** 2026-12-03
+### [Chercheur en photochimie](https://www.linkedin.com/jobs/view/4482137219/) — Servier France
+- 📍 **Location:** Bolbec, Normandy, France
+- 🕒 **Posted:** 2026-12-04
 
-### [Produktionsmitarbeiter / Laborant (m/w/d) Downstream Processing](https://www.linkedin.com/jobs/view/4497313695/) — Bertrandt Group
-- 📍 **Location:** Heidelberg, Baden-Württemberg, Germany
-- 🕒 **Posted:** 2026-12-03
+### [Data Analyst](https://www.linkedin.com/jobs/view/4498518350/) — TaskVerse
+- 📍 **Location:** France
+- 🕒 **Posted:** 2026-12-04
 
-### [Research Associate -FwN- (m/f/d)](https://www.linkedin.com/jobs/view/4497328143/) — CHEManager International
-- 📍 **Location:** Hildesheim, Lower Saxony, Germany
-- 🕒 **Posted:** 2026-12-03
+### [Junior Research Scientist - Embodied Reasoning F/M](https://www.linkedin.com/jobs/view/4431693850/) — NAVER LABS Europe
+- 📍 **Location:** Meylan, Auvergne-Rhône-Alpes, France
+- 🕒 **Posted:** 2026-12-04
 
-### [Laboratory Assistant (gn) - Nachtschicht](https://www.linkedin.com/jobs/view/4472777006/) — The Quality Group
-- 📍 **Location:** Elmshorn, Schleswig-Holstein, Germany
-- 🕒 **Posted:** 2026-12-03
+### [Research Scientist in AI for Robotics F/M](https://www.linkedin.com/jobs/view/4419815256/) — NAVER LABS Europe
+- 📍 **Location:** Meylan, Auvergne-Rhône-Alpes, France
+- 🕒 **Posted:** 2026-12-04
 
-### [Research Associate in the Field of Reverse Engineering](https://www.linkedin.com/jobs/view/4497327195/) — CHEManager International
-- 📍 **Location:** Darmstadt, Hesse, Germany
-- 🕒 **Posted:** 2026-12-03
+### [Data Analyst (H/F)](https://www.linkedin.com/jobs/view/4498519283/) — Reisel
+- 📍 **Location:** Toulouse, Occitanie, France
+- 🕒 **Posted:** 2026-12-04
 
-### [Research Assistant/Associate (f/m/d)](https://www.linkedin.com/jobs/view/4497324359/) — CHEManager International
-- 📍 **Location:** Aachen, North Rhine-Westphalia, Germany
-- 🕒 **Posted:** 2026-12-03
+### [C&B Data Analyst Intern F/M](https://www.linkedin.com/jobs/view/4498521073/) — Alice & Bob
+- 📍 **Location:** Paris, Île-de-France, France
+- 🕒 **Posted:** 2026-12-04
 
-### [Chercheur en biologie structurale des antigènes virales](https://www.linkedin.com/jobs/view/4497321248/) — CEA
-- 📍 **Location:** Grenoble, Auvergne-Rhône-Alpes, France
-- 🕒 **Posted:** 2026-12-03
+### [Geometric Deep Learning Research Scientist F/M](https://www.linkedin.com/jobs/view/4430456579/) — NAVER LABS Europe
+- 📍 **Location:** Meylan, Auvergne-Rhône-Alpes, France
+- 🕒 **Posted:** 2026-12-04
 
-### [Infirmier ou Technicien de laboratoire H/F](https://www.linkedin.com/jobs/view/4498220768/) — UNIBIO Laboratoire de Biologie Médicale
-- 📍 **Location:** Tain-l’Hermitage, Auvergne-Rhône-Alpes, France
-- 🕒 **Posted:** 2026-12-03
+### [Research Scientist in Visual Representation Learning (multiple positions) F/M](https://www.linkedin.com/jobs/view/4433395291/) — NAVER LABS Europe
+- 📍 **Location:** Meylan, Auvergne-Rhône-Alpes, France
+- 🕒 **Posted:** 2026-12-04
 
-### [Superviseur Contrôle Qualité](https://www.linkedin.com/jobs/view/4488535663/) — Arabelle Solutions
-- 📍 **Location:** La Courneuve, Île-de-France, France
-- 🕒 **Posted:** 2026-12-03
+### [Technicien de laboratoire germination H/F](https://www.linkedin.com/jobs/view/4495784903/) — Vilmorin-Mikado
+- 📍 **Location:** France
+- 🕒 **Posted:** 2026-12-04
 
-### [Clinical Research Associate II - IQVIA Biotech - Netherlands - Home based (m/w/d)](https://www.linkedin.com/jobs/view/4436828215/) — IQVIA
+### [Development Lab Technician](https://www.linkedin.com/jobs/view/4495475570/) — Neways Electronics International NV
+- 📍 **Location:** Son, North Brabant, Netherlands
+- 🕒 **Posted:** 2026-12-04
+
+### [Data Analyst Consultant](https://www.linkedin.com/jobs/view/4495794584/) — Orange Business
 - 📍 **Location:** Amsterdam, North Holland, Netherlands
-- 🕒 **Posted:** 2026-12-03
+- 🕒 **Posted:** 2026-12-04
 
-### [Research Scientist, Mycotoxin & Feed Safety Solutions](https://www.linkedin.com/jobs/view/4497317915/) — Trouw Nutrition
-- 📍 **Location:** Boxmeer, North Brabant, Netherlands
-- 🕒 **Posted:** 2026-12-03
+### [Quality Control Inspector - Aerospace](https://www.linkedin.com/jobs/view/4495795566/) — McFly & Brown
+- 📍 **Location:** Leiden, South Holland, Netherlands
+- 🕒 **Posted:** 2026-12-04
 
-### [Longfunctie laborant (24-28 uur)](https://www.linkedin.com/jobs/view/4496600756/) — Alrijne Zorggroep
-- 📍 **Location:** Leiderdorp, South Holland, Netherlands
-- 🕒 **Posted:** 2026-12-03
+### [Quality Control Inspector – Aerospace](https://www.linkedin.com/jobs/view/4496104056/) — McFly & Brown
+- 📍 **Location:** Leiden, South Holland, Netherlands
+- 🕒 **Posted:** 2026-12-04
 
-### [Research Scientist 2](https://www.linkedin.com/jobs/view/4498229513/) — Charles River Laboratories
-- 📍 **Location:** Tranent, Scotland, United Kingdom
-- 🕒 **Posted:** 2026-12-03
+### [QC Analyst II](https://www.linkedin.com/jobs/view/4495794544/) — Evotec
+- 📍 **Location:** Abingdon-On-Thames, England, United Kingdom
+- 🕒 **Posted:** 2026-12-04
 
-### [Research Associates in Phytoplankton Carbon Fixation (3 roles)](https://www.linkedin.com/jobs/view/4498212825/) — University of York
-- 📍 **Location:** York, England, United Kingdom
-- 🕒 **Posted:** 2026-12-03
+### [Research Assistant/Associate](https://www.linkedin.com/jobs/view/4497510532/) — Newcastle University
+- 📍 **Location:** Newcastle, England, United Kingdom
+- 🕒 **Posted:** 2026-12-04
 
-### [Research Technician](https://www.linkedin.com/jobs/view/4497314782/) — The University of Manchester
-- 📍 **Location:** Manchester, England, United Kingdom
-- 🕒 **Posted:** 2026-12-03
+### [Research Associate](https://www.linkedin.com/jobs/view/4495929440/) — Newcastle University
+- 📍 **Location:** Newcastle, England, United Kingdom
+- 🕒 **Posted:** 2026-12-04
 
-### [Research Associate in Cognitive Neuroscience](https://www.linkedin.com/jobs/view/4497310894/) — The University of Manchester
-- 📍 **Location:** Manchester, England, United Kingdom
-- 🕒 **Posted:** 2026-12-03
+### [Research Assistant / Associate in Rock Magnetism x 2 (Fixed Term)](https://www.linkedin.com/jobs/view/4497513370/) — University of Cambridge
+- 📍 **Location:** Cambridge, England, United Kingdom
+- 🕒 **Posted:** 2026-12-04
 
-### [Remote Inspector and Laboratory Assistant](https://www.linkedin.com/jobs/view/4495727073/) — Ovarro
-- 📍 **Location:** Chesterfield, England, United Kingdom
-- 🕒 **Posted:** 2026-12-03
+### [Research Assistant in Rock Magnetism x 2 (Fixed Term)](https://www.linkedin.com/jobs/view/4497516300/) — University of Cambridge
+- 📍 **Location:** Cambridge, England, United Kingdom
+- 🕒 **Posted:** 2026-12-04
 
-### [Data Analyst](https://www.linkedin.com/jobs/view/4498219550/) — Harrington Starr
+### [Founding Research Associate at early-stage Market Intelligence startup (£35-40k)](https://www.linkedin.com/jobs/view/4498507881/) — Jumpstart
 - 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-12-03
+- 🕒 **Posted:** 2026-12-04
 
-### [Trainee Lab Technician](https://www.linkedin.com/jobs/view/4498231347/) — Specsavers
-- 📍 **Location:** Maidenhead, England, United Kingdom
-- 🕒 **Posted:** 2026-12-03
+### [Contract Data Analyst - Transformation and Operations](https://www.linkedin.com/jobs/view/4498514784/) — TLT LLP
+- 📍 **Location:** Greater Bristol Area, United Kingdom
+- 🕒 **Posted:** 2026-12-04
 
-### [Data Analyst](https://www.linkedin.com/jobs/view/4473910812/) — Trainline
-- 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-12-03
+### [Staff Data Analyst](https://www.linkedin.com/jobs/view/4485895892/) — Graphcore
+- 📍 **Location:** Bristol, England, United Kingdom
+- 🕒 **Posted:** 2026-12-04
 
-### [Mission Belgique _ Data analyste informatique KYC (H/F) (IT) / Freelance](https://www.linkedin.com/jobs/view/4498228243/) — Free-Work
-- 📍 **Location:** Auderghem, Belgium
-- 🕒 **Posted:** 2026-12-03
+### [Clinical Research Associate](https://www.linkedin.com/jobs/view/4498517787/) — ICON Strategic Solutions
+- 📍 **Location:** Mechelen, Flemish Region, Belgium
+- 🕒 **Posted:** 2026-12-04
 
-### [Business Data Analyst.](https://www.linkedin.com/jobs/view/4488191116/) — AXA
+### [Business Data Analyst](https://www.linkedin.com/jobs/view/4487330182/) — AXA
 - 📍 **Location:** Brussels, Brussels Region, Belgium
-- 🕒 **Posted:** 2026-12-03
+- 🕒 **Posted:** 2026-12-04
 
-### [Research assistant with a focus on molecular mechanism underlying alpha-gal syndrome](https://www.linkedin.com/jobs/view/4498234305/) — Karolinska Institutet
-- 📍 **Location:** Solna, Stockholm County, Sweden
-- 🕒 **Posted:** 2026-12-03
+### [Electrical Quality Control Lead](https://www.linkedin.com/jobs/view/4498527126/) — Rent a Recruiter
+- 📍 **Location:** Gävle, Gävleborg County, Sweden
+- 🕒 **Posted:** 2026-12-04
 
-### [Data Analyst till Greater Than](https://www.linkedin.com/jobs/view/4497332453/) — Re:con Finance AB
-- 📍 **Location:** Stockholm, Stockholm County, Sweden
-- 🕒 **Posted:** 2026-12-03
+### [Mechanical Quality Control Lead](https://www.linkedin.com/jobs/view/4498525345/) — Rent a Recruiter
+- 📍 **Location:** Gävle, Gävleborg County, Sweden
+- 🕒 **Posted:** 2026-12-04
 
-### [Quality Control Technician](https://www.linkedin.com/jobs/view/4495715671/) — Catalyx
-- 📍 **Location:** Cork, County Cork, Ireland
-- 🕒 **Posted:** 2026-12-03
-
-### [Specialist Biomedical Scientist/ Trainee](https://www.linkedin.com/jobs/view/4495708962/) — NHS Ayrshire & Arran
-- 📍 **Location:** Hospital, County Limerick, Ireland
-- 🕒 **Posted:** 2026-12-03
-
-### [Clinical Research Fellow - General Surgery](https://www.linkedin.com/jobs/view/4495721503/) — NHS Ayrshire & Arran
-- 📍 **Location:** Hospital, County Limerick, Ireland
-- 🕒 **Posted:** 2026-12-03
+### [Quality Controller](https://www.linkedin.com/jobs/view/4493848043/) — Castle Group Ireland
+- 📍 **Location:** Gort, County Galway, Ireland
+- 🕒 **Posted:** 2026-12-04
