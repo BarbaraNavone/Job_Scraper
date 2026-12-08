@@ -1,40 +1,21 @@
 # 🔥 LinkedIn — Biotechnology & Bioinformatics x Barbara Roles
-*Last updated: 2026-12-07 05:51 UTC*
+*Last updated: 2026-12-08 08:53 UTC*
 
-**9 new role(s)** since last run · 9 total in last 1h
+**4 new role(s)** since last run · 4 total in last 1h
 
-### [Lab Analyst Intern](https://www.linkedin.com/jobs/view/4499219195/) — Philip Morris International
-- 📍 **Location:** Bergen op Zoom, North Brabant, Netherlands
-- 🕒 **Posted:** 2026-12-07
+### [Audio AI Research Scientist — Audio Source Separation](https://www.linkedin.com/jobs/view/4496877020/) — Bose Corporation
+- 📍 **Location:** France
+- 💰 **Salary:** $165,400-$227,500
+- 🕒 **Posted:** 2026-12-08
 
-### [Lab Analyst Intern](https://www.linkedin.com/jobs/view/4499219194/) — Philip Morris International
-- 📍 **Location:** Amsterdam, North Holland, Netherlands
-- 🕒 **Posted:** 2026-12-07
+### [Associate Scientist](https://www.linkedin.com/jobs/view/4478799420/) — Azenta Life Sciences
+- 📍 **Location:** Milton Keynes, England, United Kingdom
+- 🕒 **Posted:** 2026-12-08
 
-### [Computational Biology & Bioinformatics (PhD) Expert (Remote)](https://www.linkedin.com/jobs/view/4499207964/) — Crewlia
-- 📍 **Location:** United Kingdom
-- 🕒 **Posted:** 2026-12-07
+### [Research Assistant in Intelligent Inspection (Part Time, Fixed Term)](https://www.linkedin.com/jobs/view/4496870684/) — University of Nottingham
+- 📍 **Location:** Nottingham, England, United Kingdom
+- 🕒 **Posted:** 2026-12-08
 
-### [Clinical, Microbiome & Translational Research Scientist (PhD) (Remote)](https://www.linkedin.com/jobs/view/4499222143/) — Crewlia
-- 📍 **Location:** United Kingdom
-- 🕒 **Posted:** 2026-12-07
-
-### [Life Sciences Research Scientist (PhD): Wet Lab & Computational Biology (Remote)](https://www.linkedin.com/jobs/view/4499207960/) — Crewlia
-- 📍 **Location:** United Kingdom
-- 🕒 **Posted:** 2026-12-07
-
-### [Computational Biologist (Wet Lab) – AI Research Task Design (Remote)](https://www.linkedin.com/jobs/view/4499220103/) — Crewlia
-- 📍 **Location:** United Kingdom
-- 🕒 **Posted:** 2026-12-07
-
-### [PhysioNet Competitor – Biomedical Signal Processing and ML (Remote)](https://www.linkedin.com/jobs/view/4499224170/) — Crewlia
-- 📍 **Location:** United Kingdom
-- 🕒 **Posted:** 2026-12-07
-
-### [Life Sciences Research Assistant (Remote)](https://www.linkedin.com/jobs/view/4499210781/) — Crewlia
-- 📍 **Location:** United Kingdom
-- 🕒 **Posted:** 2026-12-07
-
-### [Research Scientist - Computer Science & Computational Physics (Remote)](https://www.linkedin.com/jobs/view/4499224119/) — Crewlia
-- 📍 **Location:** United Kingdom
-- 🕒 **Posted:** 2026-12-07
+### [Associate Scientist](https://www.linkedin.com/jobs/view/4479001251/) — Azenta Life Sciences
+- 📍 **Location:** Oxford, England, United Kingdom
+- 🕒 **Posted:** 2026-12-08
