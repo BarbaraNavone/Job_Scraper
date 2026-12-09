@@ -1,21 +1,17 @@
 # 🔥 LinkedIn — Biotechnology & Bioinformatics x Barbara Roles
-*Last updated: 2026-12-08 08:53 UTC*
+*Last updated: 2026-12-09 02:45 UTC*
 
-**4 new role(s)** since last run · 4 total in last 1h
+**3 new role(s)** since last run · 3 total in last 1h
 
-### [Audio AI Research Scientist — Audio Source Separation](https://www.linkedin.com/jobs/view/4496877020/) — Bose Corporation
-- 📍 **Location:** France
-- 💰 **Salary:** $165,400-$227,500
-- 🕒 **Posted:** 2026-12-08
+### [Laborant:in – Mikrobiologische Qualitätskontrolle](https://www.linkedin.com/jobs/view/4500097415/) — CSL
+- 📍 **Location:** Berne, Switzerland
+- 🕒 **Posted:** 2026-12-09
 
-### [Associate Scientist](https://www.linkedin.com/jobs/view/4478799420/) — Azenta Life Sciences
-- 📍 **Location:** Milton Keynes, England, United Kingdom
-- 🕒 **Posted:** 2026-12-08
+### [Laboratory Technician](https://www.linkedin.com/jobs/view/4499082454/) — Avara Foods
+- 📍 **Location:** Hereford, England, United Kingdom
+- 🕒 **Posted:** 2026-12-09
 
-### [Research Assistant in Intelligent Inspection (Part Time, Fixed Term)](https://www.linkedin.com/jobs/view/4496870684/) — University of Nottingham
-- 📍 **Location:** Nottingham, England, United Kingdom
-- 🕒 **Posted:** 2026-12-08
-
-### [Associate Scientist](https://www.linkedin.com/jobs/view/4479001251/) — Azenta Life Sciences
-- 📍 **Location:** Oxford, England, United Kingdom
-- 🕒 **Posted:** 2026-12-08
+### [Research Scientist](https://www.linkedin.com/jobs/view/4499086301/) — Aleadin Consulting
+- 📍 **Location:** United Kingdom
+- 💰 **Salary:** $3,000.00/mo - $8,000.00/mo
+- 🕒 **Posted:** 2026-12-09
