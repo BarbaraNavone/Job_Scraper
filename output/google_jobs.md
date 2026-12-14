@@ -1,5 +1,5 @@
 # 🔎 Google Jobs — Biotechnology & Bioinformatics x Barbara Roles
-*Last updated: 2026-12-13 07:39 UTC*
+*Last updated: 2026-12-14 07:16 UTC*
 
 **0 new role(s)** since last run · 0 total in last 24h
 
