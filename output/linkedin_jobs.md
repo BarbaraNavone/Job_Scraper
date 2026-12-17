@@ -1,56 +1,36 @@
 # 🔥 LinkedIn — Biotechnology & Bioinformatics x Barbara Roles
-*Last updated: 2026-12-17 10:21 UTC*
+*Last updated: 2026-12-17 20:41 UTC*
 
-**13 new role(s)** since last run · 13 total in last 1h
+**8 new role(s)** since last run · 8 total in last 1h
 
-### [Clinical Research Associate (CRA) - Law 68/99 Art. 18](https://www.linkedin.com/jobs/view/4331510697/) — Medpace
-- 📍 **Location:** Milan, Lombardy, Italy
+### [Laborant*in Produktanalytik Anorganik (w/m/d)](https://www.linkedin.com/jobs/view/4503765141/) — TÜV Rheinland Group
+- 📍 **Location:** Nuremberg, Bavaria, Germany
 - 🕒 **Posted:** 2026-12-17
 
-### [Quality Control Operator](https://www.linkedin.com/jobs/view/4501670467/) — Adecco
-- 📍 **Location:** Pomezia, Latium, Italy
+### [Laborant*in im chemischen Labor für Bedarfsgegenstände (w/m/d)](https://www.linkedin.com/jobs/view/4503759454/) — TÜV Rheinland Group
+- 📍 **Location:** Nuremberg, Bavaria, Germany
 - 🕒 **Posted:** 2026-12-17
 
-### [TECNICO ADDETTO AL CONTROLLO QUALITÀ](https://www.linkedin.com/jobs/view/4503467073/) — In Job
-- 📍 **Location:** Remedello, Lombardy, Italy
+### [Lab Technician](https://www.linkedin.com/jobs/view/4487291391/) — Ingredion Incorporated
+- 📍 **Location:** Hamburg, Hamburg, Germany
 - 🕒 **Posted:** 2026-12-17
 
-### [QUALITY CONTROLLER](https://www.linkedin.com/jobs/view/4501660772/) — ADHR GROUP
-- 📍 **Location:** Nogarole Rocca, Veneto, Italy
+### [Chercheur post-doctoral en catalyse moléculaire et transition de spin (H/F)](https://www.linkedin.com/jobs/view/4503764580/) — ICMN
+- 📍 **Location:** Toulouse, Occitanie, France
 - 🕒 **Posted:** 2026-12-17
 
-### [Clinical Research Associate](https://www.linkedin.com/jobs/view/4494628213/) — ICON Strategic Solutions
-- 📍 **Location:** Frankfurt am Main, Hesse, Germany
+### [Technicien de laboratoire H/F chimie et sciences physiques](https://www.linkedin.com/jobs/view/4503752998/) — ICMN
+- 📍 **Location:** Nantes, Pays de la Loire, France
 - 🕒 **Posted:** 2026-12-17
 
-### [Biologielaborant / Laborant Mikrobiologie (m/w/d)](https://www.linkedin.com/jobs/view/4501668567/) — Werner & Mertz GmbH
-- 📍 **Location:** Mainz, Rhineland-Palatinate, Germany
+### [Lead Clinician (Haemato-Oncology) – Scottish Strategic Network for Genomic Medicine (SSNGM)](https://www.linkedin.com/jobs/view/4502033169/) — NHS Ayrshire & Arran
+- 📍 **Location:** Glasgow, Scotland, United Kingdom
 - 🕒 **Posted:** 2026-12-17
 
-### [Data Analyst](https://www.linkedin.com/jobs/view/4503468220/) — TaskVerse
-- 📍 **Location:** Germany
+### [Lead Clinician (Solid Tumour) , Scottish Strategic Network for Genomic Medicine](https://www.linkedin.com/jobs/view/4502016833/) — NHS Ayrshire & Arran
+- 📍 **Location:** Glasgow, Scotland, United Kingdom
 - 🕒 **Posted:** 2026-12-17
 
-### [Expert Data Analyst Power BI / MSBI (H/F)](https://www.linkedin.com/jobs/view/4245345591/) — Sibylone
-- 📍 **Location:** Paris, Île-de-France, France
-- 🕒 **Posted:** 2026-12-17
-
-### [Data Analyst Confirmé F/H](https://www.linkedin.com/jobs/view/4476156796/) — OPEN
-- 📍 **Location:** Lille, Hauts-de-France, France
-- 🕒 **Posted:** 2026-12-17
-
-### [Werken en leren tegelijk - Leerling Laborant KNF - Heemstede](https://www.linkedin.com/jobs/view/4502371023/) — SEIN - Expertisecentrum voor epilepsie en slaapgeneeskunde
-- 📍 **Location:** Heemstede, North Holland, Netherlands
-- 🕒 **Posted:** 2026-12-17
-
-### [Research Scientist - Assays](https://www.linkedin.com/jobs/view/4503449822/) — Abercorn Sinclair
-- 📍 **Location:** Edinburgh, Scotland, United Kingdom
-- 🕒 **Posted:** 2026-12-17
-
-### [Associate Scientist](https://www.linkedin.com/jobs/view/4493404515/) — Evotec
-- 📍 **Location:** Alderley, England, United Kingdom
-- 🕒 **Posted:** 2026-12-17
-
-### [Research Associate til Colliers i København](https://www.linkedin.com/jobs/view/4503461455/) — Colliers
-- 📍 **Location:** Copenhagen Municipality, Capital Region of Denmark, Denmark
+### [Lead Clinician (Germline/Rare Diseases) Scottish Strategic Network for Genomic Medicine](https://www.linkedin.com/jobs/view/4502028370/) — NHS Ayrshire & Arran
+- 📍 **Location:** Glasgow, Scotland, United Kingdom
 - 🕒 **Posted:** 2026-12-17
