@@ -1,159 +1,155 @@
 # 🟦 Indeed — Biotechnology & Bioinformatics x Barbara Roles
-*Last updated: 2026-12-09 13:45 UTC*
+*Last updated: 2026-12-17 04:48 UTC*
 
-**26 new role(s)** since last run · 26 total in last 24h
+**25 new role(s)** since last run · 25 total in last 24h
 
-### [Tecnico di laboratorio microbiologico](https://it.indeed.com/viewjob?jk=4fcabe1e6d0350de) — H.R. BIOANALYSIS SRL
-- 📍 **Location:** Avellino, CAM, Italy
-- 💰 **Salary:** $800/mo
-- **Work mode:** On-site
-- **Job type:** contract
-- 🕒 **Posted:** 2026-12-09
-
-### [Biologo Nutrizionista](https://it.indeed.com/viewjob?jk=8c5f37a96160176f) — Gruppo Troiano SRL
-- 📍 **Location:** Lavoro da casa, Italy
-- 💰 **Salary:** $39.96–$101.99/hr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Tecnico di laboratorio](https://it.indeed.com/viewjob?jk=3d068b0452fc9e53) — CHIBO SRL
-- 📍 **Location:** Parma, EMI, Italy
-- 💰 **Salary:** $810–$2200/mo
+### [Lab Analyst Intern](https://it.indeed.com/viewjob?jk=66aaae6bcac31e67) — Philip Morris International
+- 📍 **Location:** Bologna, EMI, Italy
+- 💰 **Salary:** $900/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Tecnico di laboratorio chimico](https://it.indeed.com/viewjob?jk=583c77597be4344c) — KIMIKANDO SRL
-- 📍 **Location:** Arezzo, TOS, Italy
-- 💰 **Salary:** $18k–$25k/yr
+### [Internship - Data Analyst/Scientist, Food Security Assessment and Targeting team in Rome, Italy](https://it.indeed.com/viewjob?jk=98aacda665cc4392) — World Food Programme
+- 📍 **Location:** Roma, LAZ, Italy
+- 💰 **Salary:** $1000/mo
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Asc Laboratory Technician](https://ch.indeed.com/viewjob?jk=ccc25a0f1acee11e) — Teleflex
+- 📍 **Location:** Bülach, ZH, Switzerland
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Internship - Marketing Data Analyst - Configurator & Digital Tools](https://it.indeed.com/viewjob?jk=70a0d85d2c3831ea) — ABB
-- 📍 **Location:** Dalmine, LOM, Italy
-- **Work mode:** On-site
-- **Job type:** internship
-- 🕒 **Posted:** 2026-12-09
-
-### [Field Service Technician (m/f/d) | Pharmaceutical & Biotechnology Industry](https://ch.indeed.com/viewjob?jk=cf613c2d59dbdb4b) — STERIS
-- 📍 **Location:** Zürich, ZH, Switzerland
+### [Quality Control Microbiologie Analyst I](https://ch.indeed.com/viewjob?jk=b069ee0a81121424) — Takeda Pharmaceuticals
+- 📍 **Location:** Neuchâtel, NE, Switzerland
+- 💰 **Salary:** $63k–$86k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Lab Technician / Research Associate, DNA & Molecular Biology](https://ch.indeed.com/viewjob?jk=7023d95798336e3d) — Adaptyv
-- 📍 **Location:** Lausanne, VD, Switzerland
+### [PhD position in Immunology / Dendritic Cell Biology (m/f/x)](https://de.indeed.com/viewjob?jk=19000a75f76fdeed) — Ludwig-Maximilians-...
+- 📍 **Location:** Planegg, BY, Germany
+- **Work mode:** On-site
+- **Job type:** parttime, fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Doctoral / Post-Doctoral Position in Systems Biology & Biomedical Data Sciences](https://de.indeed.com/viewjob?jk=c92cd2b862bcbe45) — University of Konstanz
+- 📍 **Location:** Konstanz, BW, Germany
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Lab Technician / Research Associate, Developability](https://ch.indeed.com/viewjob?jk=67e2fabe5b96e497) — Adaptyv
-- 📍 **Location:** Lausanne, VD, Switzerland
+### [Research Associate (all genders) - Deep Learning for Dialogue Enhancement](https://de.indeed.com/viewjob?jk=1b1702a996499f20) — Fraunhofer IIS
+- 📍 **Location:** Erlangen, BY, Germany
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Lab Technician / Research Associate, Enzyme Assays](https://ch.indeed.com/viewjob?jk=6939e1c4a397f421) — Adaptyv
-- 📍 **Location:** Lausanne, VD, Switzerland
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Lab Technician / Research Associate, Protein Expression & Purification](https://ch.indeed.com/viewjob?jk=566e3232a1b124b2) — Adaptyv
-- 📍 **Location:** Lausanne, VD, Switzerland
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Biologisch-Technische Assistenten (BTA), Biotechnologische Assistenten (BioTA), Chemisch-Technische Assistenten (CTA) oder Biologie-Laboranten als Lab Analyst (m/w/d)](https://de.indeed.com/viewjob?jk=582a7414d071e2db) — ProtaGene GmbH
-- 📍 **Location:** Heilbronn, BW, Germany
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
-
-### [Research Associate for the Project “Second messenger signalling and translation in astrocytes” within the SFB 1797: “Translation in Time and Space”](https://de.indeed.com/viewjob?jk=cecc531e9baf0dfe) — Universität Hamburg
-- 📍 **Location:** Hamburg, HH, Germany
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Klinischer Monitor / Clinical Research Associate (CRA) (gn*)](https://de.indeed.com/viewjob?jk=8812c875d5ccbee2) — Universitätsklinikum Münster
-- 📍 **Location:** Münster, NW, Germany
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Lab technician Paint/Laborant Lackierung (m/w/d) - Gigafactory Berlin-Brandenburg](https://de.indeed.com/viewjob?jk=4031e88b2f8be9ac) — Tesla
-- 📍 **Location:** Grünheide (Mark), BB, Germany
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Flavor Research Scientist (M/F/X)](https://fr.indeed.com/viewjob?jk=031e2cd966ab8986) — Bel Group
-- 📍 **Location:** Vendôme, CVL, France
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Intern- Bachelors or Master Data Science/Chemometrics/ Biopharmaceutical Engineering/ Automation Engineering - Biotechnology Services](https://nl.indeed.com/viewjob?jk=c065d2962c0be764) — MSD
-- 📍 **Location:** Boxmeer, NB, Netherlands
-- 💰 **Salary:** $500/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Laboratory Technician](https://nl.indeed.com/viewjob?jk=7b8b66a202e04fe0) — Enza Zaden
-- 📍 **Location:** Voorst, GE, Netherlands
-- 💰 **Salary:** $2799.20–$3451.30/mo
+### [Student or Research Assistant (f/m/d)](https://de.indeed.com/viewjob?jk=d1d88f433ef8b845) — ​​​​Leibniz-Zentrum für Agrarlandschaftsforschung (ZALF) e. V.
+- 📍 **Location:** Müncheberg, BB, Germany
 - **Work mode:** On-site
 - **Job type:** parttime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [PhD position in Medical Science with orientation towards Molecular Biology](https://se.indeed.com/viewjob?jk=dec6b558dca2e9fa) — Umeå Universitet
-- 📍 **Location:** Umeå, AC, Sweden
-- **Work mode:** On-site
-- **Job type:** contract
-- 🕒 **Posted:** 2026-12-08
-
-### [Quality Control Analyst](https://se.indeed.com/viewjob?jk=2666cee4c4ebb14f) — JobBusters AB
-- 📍 **Location:** Uppsala, C, Sweden
-- **Work mode:** On-site
-- **Job type:** fulltime, contract
-- 🕒 **Posted:** 2026-12-08
-
-### [Quality Control Analyst](https://se.indeed.com/viewjob?jk=b037ad91bdf78721) — Adxto AB
-- 📍 **Location:** Uppsala, C, Sweden
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
-
-### [Laboratory technician (laborant) in Animal Biosolutions Scientific Support, Novonesis](https://dk.indeed.com/viewjob?jk=d5caba47ee60d918) — Novonesis
-- 📍 **Location:** Kongens Lyngby, D84, Denmark
+### [(Junior) Research Scientist - food supplements (all genders)](https://de.indeed.com/viewjob?jk=8bb3b93ff2899e08) — Sunday Natural
+- 📍 **Location:** Berlin, BE, Germany
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Laboratory Technicians for CMC Analytical Development](https://dk.indeed.com/viewjob?jk=ba0064974bf7fc4d) — Novo
-- 📍 **Location:** Måløv, D84, Denmark
+### [Test Laboratory Technician – Embedded Systems (M/F)](https://fr.indeed.com/viewjob?jk=17d53e81d2f49b75) — CTS CONSULTING & TECHNICAL SUPPORT
+- 📍 **Location:** Toulouse, O, France
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Research Assistant](https://ie.indeed.com/viewjob?jk=cd19be80d3c615ed) — Trinity College Dublin
-- 📍 **Location:** Dublin, D, Ireland
-- 💰 **Salary:** $34k/yr
+### [Scientist – Cell Biology](https://nl.indeed.com/viewjob?jk=9d54f1f7c0253db2) — Mosa Meat
+- 📍 **Location:** Maastricht, LI, Netherlands
 - **Work mode:** On-site
-- **Job type:** fulltime, contract
-- 🕒 **Posted:** 2026-12-08
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
 
-### [Temporary Laboratory Analyst - Water Framework Directive](https://ie.indeed.com/viewjob?jk=0a5e2f1bff95c6b7) — Marine Institute
-- 📍 **Location:** G, Ireland
+### [Laboratory Technician](https://nl.indeed.com/viewjob?jk=30a6e7acdd1e1783) — NRGPALLAS
+- 📍 **Location:** Petten, NH, Netherlands
+- 💰 **Salary:** $4135–$5842/mo
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
 
-### [VAC_103_2026 - LABORATORY TECHNICIAN](https://es.indeed.com/viewjob?jk=955d814623806a83) — Josep
-- 📍 **Location:** Badalona, CT, Spain
-- 💰 **Salary:** $22k/yr
+### [Lab Technician - Discovery Research](https://nl.indeed.com/viewjob?jk=e670be2ed4f5529f) — Elanco
+- 📍 **Location:** Zwolle, OV, Netherlands
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Individual Contractor (Research Assistant)](https://at.indeed.com/viewjob?jk=7b45c00b6f673411) — United Nations
+### [Research Assistant in the INFLUX project–Text mining, NLP, language models](https://se.indeed.com/viewjob?jk=1cce57b162cc60f6) — Stockholms universitet
+- 📍 **Location:** Stockholm, AB, Sweden
+- **Work mode:** On-site
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-16
+
+### [Research assistant – integration and analysis of spatiotemporal data](https://se.indeed.com/viewjob?jk=6aee61b3a7aeb1b5) — Stockholms universitet
+- 📍 **Location:** Stockholm, AB, Sweden
+- **Work mode:** On-site
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-16
+
+### [Research assistant within processing of sensory information in neuronal networks](https://se.indeed.com/viewjob?jk=8ba440c481e3de5f) — Lunds Universitet
+- 📍 **Location:** Lund, M, Sweden
+- **Work mode:** On-site
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-16
+
+### [Associate Scientist - Fermentation](https://dk.indeed.com/viewjob?jk=4ca55737e59e577a) — dsm-firmenich
+- 📍 **Location:** Hørsholm, D84, Denmark
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Research Assistant position in a project focusing on professional competencies for public sector welfare employees](https://dk.indeed.com/viewjob?jk=0fdfe7c139225fcb) — Copenhagen Business School
+- 📍 **Location:** København, D84, Denmark
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Student Assistant in Computer Science (Computational Biology)](https://dk.indeed.com/viewjob?jk=b44297a2ba9f3f0d) — University of Southern Denmark
+- 📍 **Location:** Odense, D83, Denmark
+- **Work mode:** On-site
+- **Job type:** parttime
+- 🕒 **Posted:** 2026-12-16
+
+### [QC Analyst](https://ie.indeed.com/viewjob?jk=c50cb2a82ccc9939) — Charles River Laboratories
+- 📍 **Location:** Ballina, MO, Ireland
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Research Assistant Children's Court Advocate Pilot Programme (0.8FTE)](https://ie.indeed.com/viewjob?jk=da31c187f5deab7c) — University of Limerick
+- 📍 **Location:** Limerick, LK, Ireland
+- 💰 **Salary:** $34k–$44k/yr
+- **Work mode:** On-site
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-16
+
+### [Analista Control de Calidad de Biológicos/ Analyst Quality Control of Biologics (Afternoon Shift)](https://es.indeed.com/viewjob?jk=802f4cd9180c00e0) — Kymos Group
+- 📍 **Location:** Cerdanyola del Vallès, CT, Spain
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Clinical Research Associate II - Barcelona - FSP Model - Oncology ( GU)](https://es.indeed.com/viewjob?jk=beb82e0b10423a0f) — Fortrea
+- 📍 **Location:** Barcelona, CT, Spain
+- 💰 **Salary:** $36k–$56k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Clinical Research Associate Sponsor Dedicated in Austria](https://at.indeed.com/viewjob?jk=e793e40ed73ea80f) — Fortrea
 - 📍 **Location:** Wien, W, Austria
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Laboratory Technician (FSCL)(G5)](https://at.indeed.com/viewjob?jk=42ca544a26136c3e) — International Atomic Energy Agency
+- 📍 **Location:** N, Austria
+- **Work mode:** On-site
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-16
