@@ -1,33 +1,32 @@
 # 🔥 LinkedIn — Biotechnology & Bioinformatics x Barbara Roles
-*Last updated: 2026-12-18 02:12 UTC*
+*Last updated: 2026-12-18 09:30 UTC*
 
 **7 new role(s)** since last run · 7 total in last 1h
 
-### [Clinical Research Associate II - Paris Region, France - FSP](https://www.linkedin.com/jobs/view/4502493457/) — Parexel
-- 📍 **Location:** France
+### [ADDETTI AL CONTROLLO QUALITÀ MECCANICO](https://www.linkedin.com/jobs/view/4503929655/) — AxL S.p.A. - Agenzia per il Lavoro
+- 📍 **Location:** Borgo Ticino, Piedmont, Italy
 - 🕒 **Posted:** 2026-12-18
 
-### [Technicien de laboratoire H/F chimie et sciences physiques](https://www.linkedin.com/jobs/view/4503908291/) — Centre Lasers Intenses et Applications
-- 📍 **Location:** Nantes, Pays de la Loire, France
+### [Research Scientist (f_m_x) for GRACE-FO Level-1 Software Development](https://www.linkedin.com/jobs/view/4502089056/) — GFZ Helmholtz Centre for Geosciences
+- 📍 **Location:** Wessling, Bavaria, Germany
 - 🕒 **Posted:** 2026-12-18
 
-### [Data Analyst](https://www.linkedin.com/jobs/view/4503911779/) — University of Leeds
-- 📍 **Location:** Leeds, England, United Kingdom
+### [Agent de contrôle qualité F/H](https://www.linkedin.com/jobs/view/4502035632/) — Synergie France
+- 📍 **Location:** Figeac, Occitanie, France
 - 🕒 **Posted:** 2026-12-18
 
-### [Lab Technican (m/w/d) im Bereich Molecular Biology Vector Platform](https://www.linkedin.com/jobs/view/4503906110/) — Nordmark Pharma GmbH
-- 📍 **Location:** Uetersen, Schleswig-Holstein, Germany
-- 🕒 **Posted:** 2026-12-17
+### [Business Data Analyst](https://www.linkedin.com/jobs/view/4503945651/) — Athsai
+- 📍 **Location:** England, United Kingdom
+- 🕒 **Posted:** 2026-12-18
 
-### [Clinical Research Associate (m/w/d)](https://www.linkedin.com/jobs/view/4498196587/) — Pfizer
-- 📍 **Location:** Berlin, Berlin, Germany
-- 🕒 **Posted:** 2026-12-17
+### [Data Analyst](https://www.linkedin.com/jobs/view/4502080905/) — LexisNexis Risk Solutions
+- 📍 **Location:** United Kingdom
+- 🕒 **Posted:** 2026-12-18
 
-### [Audio AI Research Scientist — Audio Understanding](https://www.linkedin.com/jobs/view/4503793583/) — Bose Corporation
-- 📍 **Location:** Berlin, Berlin, Germany
-- 💰 **Salary:** $165,400-$227,500
-- 🕒 **Posted:** 2026-12-17
+### [Data Analyst (Banking Experience)](https://www.linkedin.com/jobs/view/4503949597/) — MPower Plus
+- 📍 **Location:** Greater Bristol Area, United Kingdom
+- 🕒 **Posted:** 2026-12-18
 
-### [Data Analyst Level 4](https://www.linkedin.com/jobs/view/4502284312/) — KLM Royal Dutch Airlines
-- 📍 **Location:** Schiphol, North Holland, Netherlands
-- 🕒 **Posted:** 2026-12-17
+### [Laboratory Assistant (Night Shift)](https://www.linkedin.com/jobs/view/4476662198/) — ALS
+- 📍 **Location:** Loughrea, County Galway, Ireland
+- 🕒 **Posted:** 2026-12-18
