@@ -1,32 +1,20 @@
 # 🔥 LinkedIn — Biotechnology & Bioinformatics x Barbara Roles
-*Last updated: 2026-12-18 09:30 UTC*
+*Last updated: 2026-12-18 20:49 UTC*
 
-**7 new role(s)** since last run · 7 total in last 1h
+**4 new role(s)** since last run · 4 total in last 1h
 
-### [ADDETTI AL CONTROLLO QUALITÀ MECCANICO](https://www.linkedin.com/jobs/view/4503929655/) — AxL S.p.A. - Agenzia per il Lavoro
-- 📍 **Location:** Borgo Ticino, Piedmont, Italy
+### [Clinical Research Associate](https://www.linkedin.com/jobs/view/4502561464/) — SoTalent
+- 📍 **Location:** Germany
 - 🕒 **Posted:** 2026-12-18
 
-### [Research Scientist (f_m_x) for GRACE-FO Level-1 Software Development](https://www.linkedin.com/jobs/view/4502089056/) — GFZ Helmholtz Centre for Geosciences
-- 📍 **Location:** Wessling, Bavaria, Germany
+### [Clinical Research Associate](https://www.linkedin.com/jobs/view/4503993024/) — High5
+- 📍 **Location:** Paris, Île-de-France, France
 - 🕒 **Posted:** 2026-12-18
 
-### [Agent de contrôle qualité F/H](https://www.linkedin.com/jobs/view/4502035632/) — Synergie France
-- 📍 **Location:** Figeac, Occitanie, France
+### [Chercheur Postdoctorant H/F pour étudier la régulation des centromères et l'organisation du génome chez les lépidoptères](https://www.linkedin.com/jobs/view/4504144927/) — ICMN
+- 📍 **Location:** Paris, Île-de-France, France
 - 🕒 **Posted:** 2026-12-18
 
-### [Business Data Analyst](https://www.linkedin.com/jobs/view/4503945651/) — Athsai
-- 📍 **Location:** England, United Kingdom
-- 🕒 **Posted:** 2026-12-18
-
-### [Data Analyst](https://www.linkedin.com/jobs/view/4502080905/) — LexisNexis Risk Solutions
-- 📍 **Location:** United Kingdom
-- 🕒 **Posted:** 2026-12-18
-
-### [Data Analyst (Banking Experience)](https://www.linkedin.com/jobs/view/4503949597/) — MPower Plus
-- 📍 **Location:** Greater Bristol Area, United Kingdom
-- 🕒 **Posted:** 2026-12-18
-
-### [Laboratory Assistant (Night Shift)](https://www.linkedin.com/jobs/view/4476662198/) — ALS
-- 📍 **Location:** Loughrea, County Galway, Ireland
+### [SITE DE ST BRIEUC - TECHNICIEN DE LABORATOIRE 80 % OU 100 %](https://www.linkedin.com/jobs/view/4504157578/) — Hôpital de Saint-Brieuc
+- 📍 **Location:** Saint-Brieuc, Brittany, France
 - 🕒 **Posted:** 2026-12-18
